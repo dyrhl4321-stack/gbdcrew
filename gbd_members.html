@@ -120,7 +120,7 @@ const today = new Date();
 
 /* ---------------- 비번 게이트 (index.html 과 같은 방식) ---------------- */
 $("#enter").onclick = () => {
-  if ($("#pin").value !== "5252") { $("#pin-err").textContent = "비밀번호가 틀렸어요"; $("#pin").value = ""; return; }
+  if ($("#pin").value !== "2040") { $("#pin-err").textContent = "비밀번호가 틀렸어요"; $("#pin").value = ""; return; }
   $("#gate").hidden = true; $("#app").hidden = false;
   load();
 };
